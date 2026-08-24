@@ -23,15 +23,7 @@ similarity = pickle.load(open('similarity.pkl', 'rb'))
 
 
 def fetch_poster(movie_id):
-    url = "https://api.themoviedb.org/3/movie/{}?api_key=YOUR_API_KEY&language=en-US".format(movie_id)
-
-    data = requests.get(url)
-    data = data.json()
-
-    poster_path = data['poster_path']
-    full_path = "https://image.tmdb.org/t/p/w500/" + poster_path
-
-    return full_path
+    return "https://via.placeholder.com/500x750?text=No+Poster"
 
 
 def recommend(movie):
