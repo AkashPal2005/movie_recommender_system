@@ -22,6 +22,7 @@ movies = pickle.load(open('movie_list.pkl', 'rb'))
 similarity = pickle.load(open('similarity.pkl', 'rb'))
 
 
+
 def fetch_poster(movie_id):
     return "https://via.placeholder.com/500x750?text=No+Poster"
 
